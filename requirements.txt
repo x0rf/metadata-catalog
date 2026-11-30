@@ -1,0 +1,6 @@
+pandas
+sqlalchemy
+pyyaml
+pytest
+jsonschema
+pyarrow
