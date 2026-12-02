@@ -1,0 +1,11 @@
+﻿id,full_name,email,phone,department,hire_date,salary
+1,Иванов Иван,ivanov@company.ru,+7 (999) 123-45-67,IT,2020-01-15,150000
+2,Петрова Анна,petrova.a@company.ru,+7 (999) 987-65-43,HR,2019-05-20,120000
+3,Сидоров Алексей,sidorov@company.ru,89991112233,Marketing,2021-11-01,130000
+4,Смирнова Елена,smirnova.e@company.ru,+7 495 123 45 67,IT,2018-03-10,180000
+5,Козлов Дмитрий,kozlov.d@company.ru,+7(999)000-00-01,Finance,2022-07-14,140000
+6,Новикова Ольга,Novikova@company.ru,8-999-555-44-33,HR,2023-01-09,110000
+7,Морозов Сергей,morozov@company.ru,+79997778899,IT,2017-12-25,200000
+8,Волкова Мария,volkova.m@company.ru,,Marketing,2021-06-30,125000
+9,Лебедев Антон,lebedev@company.ru,+7 (999) 111-22-33,Finance,2020-08-15,145000
+10,Соколова Дарья,sokolova@company.ru,+79993332211,IT,2022-02-28,160000
