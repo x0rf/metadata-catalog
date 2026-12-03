@@ -1,0 +1,951 @@
+{
+  "generated_at": "2026-12-03T20:00:06.465718+00:00",
+  "sources": [
+    {
+      "id": "chinook_db",
+      "type": "sqlite",
+      "path": "./sample_data/Chinook_Sqlite.sqlite",
+      "tables": [
+        {
+          "name": "Album",
+          "row_count": 347,
+          "columns": [
+            {
+              "name": "AlbumId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                4,
+                2,
+                3,
+                5
+              ]
+            },
+            {
+              "name": "Title",
+              "type": "NVARCHAR(160)",
+              "samples": [
+                "For Those About To Rock We Salute You",
+                "Balls to the Wall",
+                "Restless and Wild",
+                "Let There Be Rock",
+                "Big Ones"
+              ]
+            },
+            {
+              "name": "ArtistId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                2,
+                2,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Artist",
+          "row_count": 275,
+          "columns": [
+            {
+              "name": "ArtistId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "samples": [
+                "AC/DC",
+                "Accept",
+                "Aerosmith",
+                "Alanis Morissette",
+                "Alice In Chains"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Customer",
+          "row_count": 59,
+          "columns": [
+            {
+              "name": "CustomerId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                3,
+                12,
+                15,
+                18
+              ]
+            },
+            {
+              "name": "FirstName",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Luís",
+                "Leonie",
+                "François",
+                "Bjørn",
+                "František"
+              ]
+            },
+            {
+              "name": "LastName",
+              "type": "NVARCHAR(20)",
+              "samples": [
+                "Gonçalves",
+                "Köhler",
+                "Tremblay",
+                "Hansen",
+                "Wichterlová"
+              ]
+            },
+            {
+              "name": "Company",
+              "type": "NVARCHAR(80)",
+              "samples": [
+                "Embraer - Empresa Brasileira de Aeronáutica S.A.",
+                "JetBrains s.r.o.",
+                "Woodstock Discos",
+                "Banco do Brasil S.A.",
+                "Riotur"
+              ]
+            },
+            {
+              "name": "Address",
+              "type": "NVARCHAR(70)",
+              "samples": [
+                "Av. Brigadeiro Faria Lima, 2170",
+                "Theodor-Heuss-Straße 34",
+                "1498 rue Bélanger",
+                "Ullevålsveien 14",
+                "Klanova 9/506"
+              ]
+            },
+            {
+              "name": "City",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "São José dos Campos",
+                "Stuttgart",
+                "Montréal",
+                "Oslo",
+                "Prague"
+              ]
+            },
+            {
+              "name": "State",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "SP",
+                "QC",
+                "SP",
+                "SP",
+                "RJ"
+              ]
+            },
+            {
+              "name": "Country",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Brazil",
+                "Germany",
+                "Canada",
+                "Norway",
+                "Czech Republic"
+              ]
+            },
+            {
+              "name": "PostalCode",
+              "type": "NVARCHAR(10)",
+              "samples": [
+                "12227-000",
+                "70174",
+                "H2G 1A7",
+                "0171",
+                "14700"
+              ]
+            },
+            {
+              "name": "Phone",
+              "type": "NVARCHAR(24)",
+              "samples": [
+                "+55 (12) 3923-5555",
+                "+49 0711 2842222",
+                "+1 (514) 721-4711",
+                "+47 22 44 22 22",
+                "+420 2 4172 5555"
+              ]
+            },
+            {
+              "name": "Fax",
+              "type": "NVARCHAR(24)",
+              "samples": [
+                "+55 (12) 3923-5566",
+                "+420 2 4172 5555",
+                "+55 (11) 3033-4564",
+                "+55 (11) 3055-8131",
+                "+55 (21) 2271-7070"
+              ]
+            },
+            {
+              "name": "Email",
+              "type": "NVARCHAR(60)",
+              "samples": [
+                "luisg@embraer.com.br",
+                "leonekohler@surfeu.de",
+                "ftremblay@gmail.com",
+                "bjorn.hansen@yahoo.no",
+                "frantisekw@jetbrains.com"
+              ]
+            },
+            {
+              "name": "SupportRepId",
+              "type": "INTEGER",
+              "samples": [
+                3,
+                3,
+                3,
+                3,
+                3
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Employee",
+          "row_count": 8,
+          "columns": [
+            {
+              "name": "EmployeeId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                6,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "LastName",
+              "type": "NVARCHAR(20)",
+              "samples": [
+                "Adams",
+                "Edwards",
+                "Peacock",
+                "Park",
+                "Johnson"
+              ]
+            },
+            {
+              "name": "FirstName",
+              "type": "NVARCHAR(20)",
+              "samples": [
+                "Andrew",
+                "Nancy",
+                "Jane",
+                "Margaret",
+                "Steve"
+              ]
+            },
+            {
+              "name": "Title",
+              "type": "NVARCHAR(30)",
+              "samples": [
+                "General Manager",
+                "Sales Manager",
+                "Sales Support Agent",
+                "Sales Support Agent",
+                "Sales Support Agent"
+              ]
+            },
+            {
+              "name": "ReportsTo",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                2,
+                2,
+                2
+              ]
+            },
+            {
+              "name": "BirthDate",
+              "type": "DATETIME",
+              "samples": [
+                "1962-02-18 00:00:00",
+                "1958-12-08 00:00:00",
+                "1973-08-29 00:00:00",
+                "1947-09-19 00:00:00",
+                "1965-03-03 00:00:00"
+              ]
+            },
+            {
+              "name": "HireDate",
+              "type": "DATETIME",
+              "samples": [
+                "2002-08-14 00:00:00",
+                "2002-05-01 00:00:00",
+                "2002-04-01 00:00:00",
+                "2003-05-03 00:00:00",
+                "2003-10-17 00:00:00"
+              ]
+            },
+            {
+              "name": "Address",
+              "type": "NVARCHAR(70)",
+              "samples": [
+                "11120 Jasper Ave NW",
+                "825 8 Ave SW",
+                "1111 6 Ave SW",
+                "683 10 Street SW",
+                "7727B 41 Ave"
+              ]
+            },
+            {
+              "name": "City",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Edmonton",
+                "Calgary",
+                "Calgary",
+                "Calgary",
+                "Calgary"
+              ]
+            },
+            {
+              "name": "State",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "AB",
+                "AB",
+                "AB",
+                "AB",
+                "AB"
+              ]
+            },
+            {
+              "name": "Country",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Canada",
+                "Canada",
+                "Canada",
+                "Canada",
+                "Canada"
+              ]
+            },
+            {
+              "name": "PostalCode",
+              "type": "NVARCHAR(10)",
+              "samples": [
+                "T5K 2N1",
+                "T2P 2T3",
+                "T2P 5M5",
+                "T2P 5G3",
+                "T3B 1Y7"
+              ]
+            },
+            {
+              "name": "Phone",
+              "type": "NVARCHAR(24)",
+              "samples": [
+                "+1 (780) 428-9482",
+                "+1 (403) 262-3443",
+                "+1 (403) 262-3443",
+                "+1 (403) 263-4423",
+                "1 (780) 836-9987"
+              ]
+            },
+            {
+              "name": "Fax",
+              "type": "NVARCHAR(24)",
+              "samples": [
+                "+1 (780) 428-3457",
+                "+1 (403) 262-3322",
+                "+1 (403) 262-6712",
+                "+1 (403) 263-4289",
+                "1 (780) 836-9543"
+              ]
+            },
+            {
+              "name": "Email",
+              "type": "NVARCHAR(60)",
+              "samples": [
+                "andrew@chinookcorp.com",
+                "nancy@chinookcorp.com",
+                "jane@chinookcorp.com",
+                "margaret@chinookcorp.com",
+                "steve@chinookcorp.com"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Genre",
+          "row_count": 25,
+          "columns": [
+            {
+              "name": "GenreId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "samples": [
+                "Rock",
+                "Jazz",
+                "Metal",
+                "Alternative & Punk",
+                "Rock And Roll"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Invoice",
+          "row_count": 412,
+          "columns": [
+            {
+              "name": "InvoiceId",
+              "type": "INTEGER",
+              "samples": [
+                98,
+                121,
+                143,
+                195,
+                316
+              ]
+            },
+            {
+              "name": "CustomerId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "name": "InvoiceDate",
+              "type": "DATETIME",
+              "samples": [
+                "2021-01-01 00:00:00",
+                "2021-01-02 00:00:00",
+                "2021-01-03 00:00:00",
+                "2021-01-06 00:00:00",
+                "2021-01-11 00:00:00"
+              ]
+            },
+            {
+              "name": "BillingAddress",
+              "type": "NVARCHAR(70)",
+              "samples": [
+                "Theodor-Heuss-Straße 34",
+                "Ullevålsveien 14",
+                "Grétrystraat 63",
+                "8210 111 ST NW",
+                "69 Salem Street"
+              ]
+            },
+            {
+              "name": "BillingCity",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Stuttgart",
+                "Oslo",
+                "Brussels",
+                "Edmonton",
+                "Boston"
+              ]
+            },
+            {
+              "name": "BillingState",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "AB",
+                "MA",
+                "Dublin",
+                "CA",
+                "WA"
+              ]
+            },
+            {
+              "name": "BillingCountry",
+              "type": "NVARCHAR(40)",
+              "samples": [
+                "Germany",
+                "Norway",
+                "Belgium",
+                "Canada",
+                "USA"
+              ]
+            },
+            {
+              "name": "BillingPostalCode",
+              "type": "NVARCHAR(10)",
+              "samples": [
+                "70174",
+                "0171",
+                "1000",
+                "T6G 2C7",
+                "2113"
+              ]
+            },
+            {
+              "name": "Total",
+              "type": "NUMERIC(10,2)",
+              "samples": [
+                1.98,
+                3.96,
+                5.94,
+                8.91,
+                13.86
+              ]
+            }
+          ]
+        },
+        {
+          "name": "InvoiceLine",
+          "row_count": 2240,
+          "columns": [
+            {
+              "name": "InvoiceLineId",
+              "type": "INTEGER",
+              "samples": [
+                579,
+                1,
+                1154,
+                1728,
+                2
+              ]
+            },
+            {
+              "name": "InvoiceId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                2,
+                2,
+                2
+              ]
+            },
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC(10,2)",
+              "samples": [
+                0.99,
+                0.99,
+                0.99,
+                0.99,
+                0.99
+              ]
+            },
+            {
+              "name": "Quantity",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "name": "MediaType",
+          "row_count": 5,
+          "columns": [
+            {
+              "name": "MediaTypeId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "samples": [
+                "MPEG audio file",
+                "Protected AAC audio file",
+                "Protected MPEG-4 video file",
+                "Purchased AAC audio file",
+                "AAC audio file"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Playlist",
+          "row_count": 18,
+          "columns": [
+            {
+              "name": "PlaylistId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ]
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(120)",
+              "samples": [
+                "Music",
+                "Movies",
+                "TV Shows",
+                "Audiobooks",
+                "90’s Music"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "PlaylistTrack",
+          "row_count": 8715,
+          "columns": [
+            {
+              "name": "PlaylistId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                2,
+                2
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Track",
+          "row_count": 3503,
+          "columns": [
+            {
+              "name": "TrackId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                6,
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "name": "Name",
+              "type": "NVARCHAR(200)",
+              "samples": [
+                "For Those About To Rock (We Salute You)",
+                "Balls to the Wall",
+                "Fast As a Shark",
+                "Restless and Wild",
+                "Princess of the Dawn"
+              ]
+            },
+            {
+              "name": "AlbumId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "name": "MediaTypeId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "name": "GenreId",
+              "type": "INTEGER",
+              "samples": [
+                1,
+                1,
+                1,
+                1,
+                1
+              ]
+            },
+            {
+              "name": "Composer",
+              "type": "NVARCHAR(220)",
+              "samples": [
+                "Angus Young, Malcolm Young, Brian Johnson",
+                "U. Dirkschneider, W. Hoffmann, H. Frank, P. Baltes, S. Kaufmann, G. Hoffmann",
+                "F. Baltes, S. Kaufman, U. Dirkscneider & W. Hoffman",
+                "F. Baltes, R.A. Smith-Diesel, S. Kaufman, U. Dirkscneider & W. Hoffman",
+                "Deaffy & R.A. Smith-Diesel"
+              ]
+            },
+            {
+              "name": "Milliseconds",
+              "type": "INTEGER",
+              "samples": [
+                343719,
+                342562,
+                230619,
+                252051,
+                375418
+              ]
+            },
+            {
+              "name": "Bytes",
+              "type": "INTEGER",
+              "samples": [
+                11170334,
+                5510424,
+                3990994,
+                4331779,
+                6290521
+              ]
+            },
+            {
+              "name": "UnitPrice",
+              "type": "NUMERIC(10,2)",
+              "samples": [
+                0.99,
+                0.99,
+                0.99,
+                0.99,
+                0.99
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hr_data",
+      "type": "csv",
+      "path": "./sample_data/employees.csv",
+      "tables": [
+        {
+          "name": "employees.csv",
+          "row_count": 10,
+          "columns": [
+            {
+              "name": "id",
+              "type": "INTEGER",
+              "samples": [
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ]
+            },
+            {
+              "name": "full_name",
+              "type": "TEXT",
+              "samples": [
+                "Иванов Иван",
+                "Петрова Анна",
+                "Сидоров Алексей",
+                "Смирнова Елена",
+                "Козлов Дмитрий"
+              ]
+            },
+            {
+              "name": "email",
+              "type": "TEXT",
+              "samples": [
+                "ivanov@company.ru",
+                "petrova.a@company.ru",
+                "sidorov@company.ru",
+                "smirnova.e@company.ru",
+                "kozlov.d@company.ru"
+              ]
+            },
+            {
+              "name": "phone",
+              "type": "TEXT",
+              "samples": [
+                "+7 (999) 123-45-67",
+                "+7 (999) 987-65-43",
+                "89991112233",
+                "+7 495 123 45 67",
+                "+7(999)000-00-01"
+              ]
+            },
+            {
+              "name": "department",
+              "type": "TEXT",
+              "samples": [
+                "IT",
+                "HR",
+                "Marketing",
+                "IT",
+                "Finance"
+              ]
+            },
+            {
+              "name": "hire_date",
+              "type": "TEXT",
+              "samples": [
+                "2020-01-15",
+                "2019-05-20",
+                "2021-11-01",
+                "2018-03-10",
+                "2022-07-14"
+              ]
+            },
+            {
+              "name": "salary",
+              "type": "INTEGER",
+              "samples": [
+                "150000",
+                "120000",
+                "130000",
+                "180000",
+                "140000"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "finance_data",
+      "type": "csv",
+      "path": "./sample_data/transactions.csv",
+      "tables": [
+        {
+          "name": "transactions.csv",
+          "row_count": 10,
+          "columns": [
+            {
+              "name": "transaction_id",
+              "type": "INTEGER",
+              "samples": [
+                "1001",
+                "1002",
+                "1003",
+                "1004",
+                "1005"
+              ]
+            },
+            {
+              "name": "customer_id",
+              "type": "INTEGER",
+              "samples": [
+                "55",
+                "12",
+                "89",
+                "55",
+                "101"
+              ]
+            },
+            {
+              "name": "amount",
+              "type": "REAL",
+              "samples": [
+                "1500.50",
+                "450.00",
+                "12000.00",
+                "300.75",
+                "8900.00"
+              ]
+            },
+            {
+              "name": "currency",
+              "type": "TEXT",
+              "samples": [
+                "RUB",
+                "RUB",
+                "RUB",
+                "RUB",
+                "RUB"
+              ]
+            },
+            {
+              "name": "status",
+              "type": "TEXT",
+              "samples": [
+                "completed",
+                "pending",
+                "completed",
+                "failed",
+                "completed"
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "TEXT",
+              "samples": [
+                "2023-10-01T10:00:00Z",
+                "2023-10-01T11:30:00Z",
+                "2023-10-02T09:15:00Z",
+                "2023-10-02T14:20:00Z",
+                "2023-10-03T08:00:00Z"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
