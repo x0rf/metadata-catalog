@@ -1,3 +1,5 @@
+from __future__ import annotations
+
 import re
 from typing import Any
 import pandas as pd
@@ -6,6 +8,7 @@ from sqlalchemy.engine import Connection
 
 EMAIL_REGEX = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 PHONE_REGEX = re.compile(r"^\+?[\d\s\-\(\)]{7,20}$")
+DATE_REGEX = re.compile(r"^\d{4}-\d{2}-\d{2}")  # даты вида 2017-12-25 не считаем телефонами
 
 
 def detect_pii_from_values(values: list[Any], col_name: str = "") -> str | None:
@@ -22,6 +25,8 @@ def detect_pii_from_values(values: list[Any], col_name: str = "") -> str | None:
     # Проверка на телефон (исключаем обычные числа/ID с точкой или слишком короткие)
     phone_hits = 0
     for v in clean_vals:
+        if DATE_REGEX.match(v):
+            continue
         digits_only = re.sub(r"\D", "", v)
         if 7 <= len(digits_only) <= 15 and PHONE_REGEX.match(v):
             phone_hits += 1

@@ -1,7 +1,10 @@
 import csv
 from pathlib import Path
 
+import pandas as pd
+
 from .base import BaseConnector
+from ..quality import analyze_pandas_column
 
 
 def _infer_type(values):
@@ -70,11 +73,15 @@ class CSVConnector(BaseConnector):
                     if len(type_values[name]) < 100:
                         type_values[name].append(value)
 
+        # Статистика и поиск персональных данных (модуль quality.py)
+        df = pd.read_csv(file_path, encoding="utf-8-sig")
+
         columns = [
             {
                 "name": name,
                 "type": _infer_type(type_values[name]),
                 "samples": samples[name],
+                **analyze_pandas_column(df[name]),
             }
             for name in names
         ]

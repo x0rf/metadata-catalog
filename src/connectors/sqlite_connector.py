@@ -1,6 +1,9 @@
 import sqlite3
 
+from sqlalchemy import create_engine
+
 from .base import BaseConnector
+from ..quality import analyze_sql_column
 
 
 def _quote_identifier(name):
@@ -19,8 +22,11 @@ class SQLiteConnector(BaseConnector):
             "tables": [],
         }
 
+        # Отдельное SQLAlchemy-соединение для статистики (quality.py ждёт его)
+        engine = create_engine(f"sqlite:///{self.path}")
+
         # Контекстный менеджер гарантирует закрытие соединения.
-        with sqlite3.connect(self.path) as connection:
+        with sqlite3.connect(self.path) as connection, engine.connect() as sa_conn:
             connection.row_factory = sqlite3.Row
             table_rows = connection.execute(
                 """
@@ -44,10 +50,6 @@ class SQLiteConnector(BaseConnector):
                     column_name = column_row["name"]
                     quoted_column = _quote_identifier(column_name)
 
-                    count = connection.execute(
-                        f"SELECT COUNT(*) FROM {quoted_table}"
-                    ).fetchone()[0]
-
                     sample_rows = connection.execute(
                         f"""
                         SELECT {quoted_column}
@@ -61,6 +63,7 @@ class SQLiteConnector(BaseConnector):
                         "name": column_name,
                         "type": column_row["type"] or "UNKNOWN",
                         "samples": [row[0] for row in sample_rows],
+                        **analyze_sql_column(sa_conn, table_name, column_name),
                     })
 
                 row_count = connection.execute(
@@ -73,4 +76,5 @@ class SQLiteConnector(BaseConnector):
                     "columns": columns,
                 })
 
+        engine.dispose()
         return result

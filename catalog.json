@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T20:00:06.465718+00:00",
+  "generated_at": "2026-12-03T21:10:12.482382+00:00",
   "sources": [
     {
       "id": "chinook_db",
@@ -19,7 +19,12 @@
                 2,
                 3,
                 5
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 347,
+              "min": 1,
+              "max": 347,
+              "pii_type": null
             },
             {
               "name": "Title",
@@ -30,7 +35,12 @@
                 "Restless and Wild",
                 "Let There Be Rock",
                 "Big Ones"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 347,
+              "min": "...And Justice For All",
+              "max": "[1997] Black Light Syndrome",
+              "pii_type": null
             },
             {
               "name": "ArtistId",
@@ -41,7 +51,12 @@
                 2,
                 2,
                 3
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 204,
+              "min": 1,
+              "max": 275,
+              "pii_type": null
             }
           ]
         },
@@ -58,7 +73,12 @@
                 3,
                 4,
                 5
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 275,
+              "min": 1,
+              "max": 275,
+              "pii_type": null
             },
             {
               "name": "Name",
@@ -69,7 +89,12 @@
                 "Aerosmith",
                 "Alanis Morissette",
                 "Alice In Chains"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 275,
+              "min": "A Cor Do Som",
+              "max": "Zeca Pagodinho",
+              "pii_type": null
             }
           ]
         },
@@ -86,7 +111,12 @@
                 12,
                 15,
                 18
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": 1,
+              "max": 59,
+              "pii_type": null
             },
             {
               "name": "FirstName",
@@ -97,7 +127,12 @@
                 "François",
                 "Bjørn",
                 "František"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 57,
+              "min": "Aaron",
+              "max": "Wyatt",
+              "pii_type": null
             },
             {
               "name": "LastName",
@@ -108,7 +143,12 @@
                 "Tremblay",
                 "Hansen",
                 "Wichterlová"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": "Almeida",
+              "max": "Zimmermann",
+              "pii_type": null
             },
             {
               "name": "Company",
@@ -119,7 +159,12 @@
                 "Woodstock Discos",
                 "Banco do Brasil S.A.",
                 "Riotur"
-              ]
+              ],
+              "null_count": 49,
+              "unique_count": 10,
+              "min": "Apple Inc.",
+              "max": "Woodstock Discos",
+              "pii_type": null
             },
             {
               "name": "Address",
@@ -130,7 +175,12 @@
                 "1498 rue Bélanger",
                 "Ullevålsveien 14",
                 "Klanova 9/506"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": "1 Infinite Loop",
+              "max": "Via Degli Scipioni, 43",
+              "pii_type": null
             },
             {
               "name": "City",
@@ -141,7 +191,12 @@
                 "Montréal",
                 "Oslo",
                 "Prague"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 53,
+              "min": "Amsterdam",
+              "max": "Yellowknife",
+              "pii_type": null
             },
             {
               "name": "State",
@@ -152,7 +207,12 @@
                 "SP",
                 "SP",
                 "RJ"
-              ]
+              ],
+              "null_count": 29,
+              "unique_count": 25,
+              "min": "AB",
+              "max": "WI",
+              "pii_type": null
             },
             {
               "name": "Country",
@@ -163,7 +223,12 @@
                 "Canada",
                 "Norway",
                 "Czech Republic"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 24,
+              "min": "Argentina",
+              "max": "United Kingdom",
+              "pii_type": null
             },
             {
               "name": "PostalCode",
@@ -174,7 +239,12 @@
                 "H2G 1A7",
                 "0171",
                 "14700"
-              ]
+              ],
+              "null_count": 4,
+              "unique_count": 55,
+              "min": "00-358",
+              "max": "X1A 1N6",
+              "pii_type": null
             },
             {
               "name": "Phone",
@@ -185,7 +255,12 @@
                 "+1 (514) 721-4711",
                 "+47 22 44 22 22",
                 "+420 2 4172 5555"
-              ]
+              ],
+              "null_count": 1,
+              "unique_count": 58,
+              "min": "+1 (204) 452-6452",
+              "max": "+91 080 22289999",
+              "pii_type": "phone"
             },
             {
               "name": "Fax",
@@ -196,7 +271,12 @@
                 "+55 (11) 3033-4564",
                 "+55 (11) 3055-8131",
                 "+55 (21) 2271-7070"
-              ]
+              ],
+              "null_count": 47,
+              "unique_count": 12,
+              "min": "+1 (212) 221-4679",
+              "max": "+55 (61) 3363-7855",
+              "pii_type": "phone"
             },
             {
               "name": "Email",
@@ -207,7 +287,12 @@
                 "ftremblay@gmail.com",
                 "bjorn.hansen@yahoo.no",
                 "frantisekw@jetbrains.com"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": "aaronmitchell@yahoo.ca",
+              "max": "wyatt.girard@yahoo.fr",
+              "pii_type": "email"
             },
             {
               "name": "SupportRepId",
@@ -218,7 +303,12 @@
                 3,
                 3,
                 3
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3,
+              "min": 3,
+              "max": 5,
+              "pii_type": null
             }
           ]
         },
@@ -235,7 +325,12 @@
                 6,
                 3,
                 4
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": 1,
+              "max": 8,
+              "pii_type": null
             },
             {
               "name": "LastName",
@@ -246,7 +341,12 @@
                 "Peacock",
                 "Park",
                 "Johnson"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "Adams",
+              "max": "Peacock",
+              "pii_type": null
             },
             {
               "name": "FirstName",
@@ -257,7 +357,12 @@
                 "Jane",
                 "Margaret",
                 "Steve"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "Andrew",
+              "max": "Steve",
+              "pii_type": null
             },
             {
               "name": "Title",
@@ -268,7 +373,12 @@
                 "Sales Support Agent",
                 "Sales Support Agent",
                 "Sales Support Agent"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 5,
+              "min": "General Manager",
+              "max": "Sales Support Agent",
+              "pii_type": null
             },
             {
               "name": "ReportsTo",
@@ -279,7 +389,12 @@
                 2,
                 2,
                 2
-              ]
+              ],
+              "null_count": 1,
+              "unique_count": 3,
+              "min": 1,
+              "max": 6,
+              "pii_type": null
             },
             {
               "name": "BirthDate",
@@ -290,7 +405,12 @@
                 "1973-08-29 00:00:00",
                 "1947-09-19 00:00:00",
                 "1965-03-03 00:00:00"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "1947-09-19 00:00:00",
+              "max": "1973-08-29 00:00:00",
+              "pii_type": null
             },
             {
               "name": "HireDate",
@@ -301,7 +421,12 @@
                 "2002-04-01 00:00:00",
                 "2003-05-03 00:00:00",
                 "2003-10-17 00:00:00"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 7,
+              "min": "2002-04-01 00:00:00",
+              "max": "2004-03-04 00:00:00",
+              "pii_type": null
             },
             {
               "name": "Address",
@@ -312,7 +437,12 @@
                 "1111 6 Ave SW",
                 "683 10 Street SW",
                 "7727B 41 Ave"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "1111 6 Ave SW",
+              "max": "923 7 ST NW",
+              "pii_type": null
             },
             {
               "name": "City",
@@ -323,7 +453,12 @@
                 "Calgary",
                 "Calgary",
                 "Calgary"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3,
+              "min": "Calgary",
+              "max": "Lethbridge",
+              "pii_type": null
             },
             {
               "name": "State",
@@ -334,7 +469,12 @@
                 "AB",
                 "AB",
                 "AB"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 1,
+              "min": "AB",
+              "max": "AB",
+              "pii_type": null
             },
             {
               "name": "Country",
@@ -345,7 +485,12 @@
                 "Canada",
                 "Canada",
                 "Canada"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 1,
+              "min": "Canada",
+              "max": "Canada",
+              "pii_type": null
             },
             {
               "name": "PostalCode",
@@ -356,7 +501,12 @@
                 "T2P 5M5",
                 "T2P 5G3",
                 "T3B 1Y7"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "T1H 1Y8",
+              "max": "T5K 2N1",
+              "pii_type": null
             },
             {
               "name": "Phone",
@@ -367,7 +517,12 @@
                 "+1 (403) 262-3443",
                 "+1 (403) 263-4423",
                 "1 (780) 836-9987"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 7,
+              "min": "+1 (403) 246-9887",
+              "max": "1 (780) 836-9987",
+              "pii_type": "phone"
             },
             {
               "name": "Fax",
@@ -378,7 +533,12 @@
                 "+1 (403) 262-6712",
                 "+1 (403) 263-4289",
                 "1 (780) 836-9543"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "+1 (403) 246-9899",
+              "max": "1 (780) 836-9543",
+              "pii_type": "phone"
             },
             {
               "name": "Email",
@@ -389,7 +549,12 @@
                 "jane@chinookcorp.com",
                 "margaret@chinookcorp.com",
                 "steve@chinookcorp.com"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 8,
+              "min": "andrew@chinookcorp.com",
+              "max": "steve@chinookcorp.com",
+              "pii_type": "email"
             }
           ]
         },
@@ -406,7 +571,12 @@
                 3,
                 4,
                 5
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 25,
+              "min": 1,
+              "max": 25,
+              "pii_type": null
             },
             {
               "name": "Name",
@@ -417,7 +587,12 @@
                 "Metal",
                 "Alternative & Punk",
                 "Rock And Roll"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 25,
+              "min": "Alternative",
+              "max": "World",
+              "pii_type": null
             }
           ]
         },
@@ -434,7 +609,12 @@
                 143,
                 195,
                 316
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 412,
+              "min": 1,
+              "max": 412,
+              "pii_type": null
             },
             {
               "name": "CustomerId",
@@ -445,7 +625,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": 1,
+              "max": 59,
+              "pii_type": null
             },
             {
               "name": "InvoiceDate",
@@ -456,7 +641,12 @@
                 "2021-01-03 00:00:00",
                 "2021-01-06 00:00:00",
                 "2021-01-11 00:00:00"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 354,
+              "min": "2021-01-01 00:00:00",
+              "max": "2025-12-22 00:00:00",
+              "pii_type": null
             },
             {
               "name": "BillingAddress",
@@ -467,7 +657,12 @@
                 "Grétrystraat 63",
                 "8210 111 ST NW",
                 "69 Salem Street"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 59,
+              "min": "1 Infinite Loop",
+              "max": "Via Degli Scipioni, 43",
+              "pii_type": null
             },
             {
               "name": "BillingCity",
@@ -478,7 +673,12 @@
                 "Brussels",
                 "Edmonton",
                 "Boston"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 53,
+              "min": "Amsterdam",
+              "max": "Yellowknife",
+              "pii_type": null
             },
             {
               "name": "BillingState",
@@ -489,7 +689,12 @@
                 "Dublin",
                 "CA",
                 "WA"
-              ]
+              ],
+              "null_count": 202,
+              "unique_count": 25,
+              "min": "AB",
+              "max": "WI",
+              "pii_type": null
             },
             {
               "name": "BillingCountry",
@@ -500,7 +705,12 @@
                 "Belgium",
                 "Canada",
                 "USA"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 24,
+              "min": "Argentina",
+              "max": "United Kingdom",
+              "pii_type": null
             },
             {
               "name": "BillingPostalCode",
@@ -511,7 +721,12 @@
                 "1000",
                 "T6G 2C7",
                 "2113"
-              ]
+              ],
+              "null_count": 28,
+              "unique_count": 55,
+              "min": "00-358",
+              "max": "X1A 1N6",
+              "pii_type": null
             },
             {
               "name": "Total",
@@ -522,7 +737,12 @@
                 5.94,
                 8.91,
                 13.86
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 23,
+              "min": 0.99,
+              "max": 25.86,
+              "pii_type": null
             }
           ]
         },
@@ -539,7 +759,12 @@
                 1154,
                 1728,
                 2
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 2240,
+              "min": 1,
+              "max": 2240,
+              "pii_type": null
             },
             {
               "name": "InvoiceId",
@@ -550,7 +775,12 @@
                 2,
                 2,
                 2
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 412,
+              "min": 1,
+              "max": 412,
+              "pii_type": null
             },
             {
               "name": "TrackId",
@@ -561,7 +791,12 @@
                 2,
                 3,
                 4
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 1984,
+              "min": 1,
+              "max": 3500,
+              "pii_type": null
             },
             {
               "name": "UnitPrice",
@@ -572,7 +807,12 @@
                 0.99,
                 0.99,
                 0.99
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 2,
+              "min": 0.99,
+              "max": 1.99,
+              "pii_type": null
             },
             {
               "name": "Quantity",
@@ -583,7 +823,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 1,
+              "min": 1,
+              "max": 1,
+              "pii_type": null
             }
           ]
         },
@@ -600,7 +845,12 @@
                 3,
                 4,
                 5
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 5,
+              "min": 1,
+              "max": 5,
+              "pii_type": null
             },
             {
               "name": "Name",
@@ -611,7 +861,12 @@
                 "Protected MPEG-4 video file",
                 "Purchased AAC audio file",
                 "AAC audio file"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 5,
+              "min": "AAC audio file",
+              "max": "Purchased AAC audio file",
+              "pii_type": null
             }
           ]
         },
@@ -628,7 +883,12 @@
                 3,
                 4,
                 5
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 18,
+              "min": 1,
+              "max": 18,
+              "pii_type": null
             },
             {
               "name": "Name",
@@ -639,7 +899,12 @@
                 "TV Shows",
                 "Audiobooks",
                 "90’s Music"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 14,
+              "min": "90’s Music",
+              "max": "TV Shows",
+              "pii_type": null
             }
           ]
         },
@@ -656,7 +921,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 14,
+              "min": 1,
+              "max": 18,
+              "pii_type": null
             },
             {
               "name": "TrackId",
@@ -667,7 +937,12 @@
                 1,
                 2,
                 2
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3503,
+              "min": 1,
+              "max": 3503,
+              "pii_type": null
             }
           ]
         },
@@ -684,7 +959,12 @@
                 7,
                 8,
                 9
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3503,
+              "min": 1,
+              "max": 3503,
+              "pii_type": null
             },
             {
               "name": "Name",
@@ -695,7 +975,12 @@
                 "Fast As a Shark",
                 "Restless and Wild",
                 "Princess of the Dawn"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3257,
+              "min": "\"40\"",
+              "max": "Último Pau-De-Arara",
+              "pii_type": null
             },
             {
               "name": "AlbumId",
@@ -706,7 +991,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 347,
+              "min": 1,
+              "max": 347,
+              "pii_type": null
             },
             {
               "name": "MediaTypeId",
@@ -717,7 +1007,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 5,
+              "min": 1,
+              "max": 5,
+              "pii_type": null
             },
             {
               "name": "GenreId",
@@ -728,7 +1023,12 @@
                 1,
                 1,
                 1
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 25,
+              "min": 1,
+              "max": 25,
+              "pii_type": null
             },
             {
               "name": "Composer",
@@ -739,7 +1039,12 @@
                 "F. Baltes, S. Kaufman, U. Dirkscneider & W. Hoffman",
                 "F. Baltes, R.A. Smith-Diesel, S. Kaufman, U. Dirkscneider & W. Hoffman",
                 "Deaffy & R.A. Smith-Diesel"
-              ]
+              ],
+              "null_count": 977,
+              "unique_count": 853,
+              "min": "A. F. Iommi, W. Ward, T. Butler, J. Osbourne",
+              "max": "roger glover",
+              "pii_type": null
             },
             {
               "name": "Milliseconds",
@@ -750,7 +1055,12 @@
                 230619,
                 252051,
                 375418
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3080,
+              "min": 1071,
+              "max": 5286953,
+              "pii_type": null
             },
             {
               "name": "Bytes",
@@ -761,7 +1071,12 @@
                 3990994,
                 4331779,
                 6290521
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3501,
+              "min": 38747,
+              "max": 1059546140,
+              "pii_type": null
             },
             {
               "name": "UnitPrice",
@@ -772,7 +1087,12 @@
                 0.99,
                 0.99,
                 0.99
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 2,
+              "min": 0.99,
+              "max": 1.99,
+              "pii_type": null
             }
           ]
         }
@@ -796,7 +1116,12 @@
                 "3",
                 "4",
                 "5"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": 1,
+              "max": 10,
+              "pii_type": null
             },
             {
               "name": "full_name",
@@ -807,7 +1132,12 @@
                 "Сидоров Алексей",
                 "Смирнова Елена",
                 "Козлов Дмитрий"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": "Волкова Мария",
+              "max": "Соколова Дарья",
+              "pii_type": null
             },
             {
               "name": "email",
@@ -818,7 +1148,12 @@
                 "sidorov@company.ru",
                 "smirnova.e@company.ru",
                 "kozlov.d@company.ru"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": "Novikova@company.ru",
+              "max": "volkova.m@company.ru",
+              "pii_type": "email"
             },
             {
               "name": "phone",
@@ -829,7 +1164,12 @@
                 "89991112233",
                 "+7 495 123 45 67",
                 "+7(999)000-00-01"
-              ]
+              ],
+              "null_count": 1,
+              "unique_count": 9,
+              "min": "+7 (999) 111-22-33",
+              "max": "89991112233",
+              "pii_type": "phone"
             },
             {
               "name": "department",
@@ -840,7 +1180,12 @@
                 "Marketing",
                 "IT",
                 "Finance"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 4,
+              "min": "Finance",
+              "max": "Marketing",
+              "pii_type": null
             },
             {
               "name": "hire_date",
@@ -851,7 +1196,12 @@
                 "2021-11-01",
                 "2018-03-10",
                 "2022-07-14"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": "2017-12-25",
+              "max": "2023-01-09",
+              "pii_type": null
             },
             {
               "name": "salary",
@@ -862,7 +1212,12 @@
                 "130000",
                 "180000",
                 "140000"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": 110000,
+              "max": 200000,
+              "pii_type": null
             }
           ]
         }
@@ -886,7 +1241,12 @@
                 "1003",
                 "1004",
                 "1005"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": 1001,
+              "max": 1010,
+              "pii_type": null
             },
             {
               "name": "customer_id",
@@ -897,7 +1257,12 @@
                 "89",
                 "55",
                 "101"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 6,
+              "min": 12,
+              "max": 310,
+              "pii_type": null
             },
             {
               "name": "amount",
@@ -908,7 +1273,12 @@
                 "12000.00",
                 "300.75",
                 "8900.00"
-              ]
+              ],
+              "null_count": 1,
+              "unique_count": 9,
+              "min": 150.0,
+              "max": 25000.0,
+              "pii_type": null
             },
             {
               "name": "currency",
@@ -919,7 +1289,12 @@
                 "RUB",
                 "RUB",
                 "RUB"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 1,
+              "min": "RUB",
+              "max": "RUB",
+              "pii_type": null
             },
             {
               "name": "status",
@@ -930,7 +1305,12 @@
                 "completed",
                 "failed",
                 "completed"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 3,
+              "min": "completed",
+              "max": "pending",
+              "pii_type": null
             },
             {
               "name": "created_at",
@@ -941,7 +1321,12 @@
                 "2023-10-02T09:15:00Z",
                 "2023-10-02T14:20:00Z",
                 "2023-10-03T08:00:00Z"
-              ]
+              ],
+              "null_count": 0,
+              "unique_count": 10,
+              "min": "2023-10-01T10:00:00Z",
+              "max": "2023-10-06T09:00:00Z",
+              "pii_type": null
             }
           ]
         }
