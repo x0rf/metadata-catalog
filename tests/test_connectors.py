@@ -1,73 +1,90 @@
-import csv
-from pathlib import Path
+import sqlite3
+import pytest
+
+from src.connectors.csv_connector import CSVConnector
+from src.connectors.sqlite_connector import SQLiteConnector
 
 
-def stub_connector_fetch(source_name: str, rows: list[dict]) -> list[dict]:
-    """Заглушка коннектора для изолированной проверки логики."""
-    if not source_name:
-        return []
-    return rows
-
-
-def load_csv_rows(csv_path: Path) -> list[dict]:
-    """Читает CSV-файл; если файла нет, возвращает пустой список."""
-    if not csv_path.exists():
-        return []
-    with csv_path.open("r", encoding="utf-8", newline="") as file:
-        return list(csv.DictReader(file))
-
-
-def test_stub_connector_with_data(stub_connector_data):
-    """День 1: заглушка возвращает ожидаемые записи."""
-    result = stub_connector_fetch("stub_source", stub_connector_data)
-    assert len(result) == 2
-    assert result[0]["name"] == "Stub Record A"
-
-
-def test_stub_connector_empty_source(stub_connector_data):
-    """День 1: пустое имя источника возвращает пустой список."""
-    assert stub_connector_fetch("", stub_connector_data) == []
-
-
-def test_temp_csv_connector(tmp_path, stub_connector_data):
-    """День 2: запись и чтение временного CSV через tmp_path."""
-    temp_csv = tmp_path / "temp_records.csv"
-    with temp_csv.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=["id", "name"])
-        writer.writeheader()
-        writer.writerows(stub_connector_data)
-
-    rows = load_csv_rows(temp_csv)
-    assert len(rows) == 2
-    assert rows[0]["id"] == "1"
-    assert rows[1]["name"] == "Stub Record B"
-
-
-def test_missing_csv_file_handled_gracefully(tmp_path):
-    """День 2: несуществующий CSV не роняет выполнение."""
-    missing_csv = tmp_path / "no_such_file.csv"
-    assert load_csv_rows(missing_csv) == []
-
-
-def test_sqlite_in_memory(memory_db):
-    """День 2: проверка работы с базой SQLite в памяти (:memory:)."""
-    memory_db.execute(
-        "CREATE TABLE items (id INTEGER PRIMARY KEY, title TEXT, active INTEGER)"
+def test_csv_connector_scans_file(tmp_path):
+    """Реальный CSVConnector сканирует файл, определяет типы и собирает примеры."""
+    csv_file = tmp_path / "records.csv"
+    csv_file.write_text(
+        "id,name,score\n1,Alpha,10.5\n2,Beta,20.0\n",
+        encoding="utf-8",
     )
-    memory_db.executemany(
-        "INSERT INTO items (id, title, active) VALUES (?, ?, ?)",
-        [
-            (1, "Alpha", 1),
-            (2, "Beta", 0),
-            (3, "Gamma", 1),
-        ],
-    )
-    memory_db.commit()
 
-    total_rows = memory_db.execute("SELECT COUNT(*) FROM items").fetchone()[0]
-    active_rows = memory_db.execute(
-        "SELECT title FROM items WHERE active = 1 ORDER BY id"
-    ).fetchall()
+    source = {
+        "id": "test_csv",
+        "type": "csv",
+        "path": str(csv_file),
+    }
+    connector = CSVConnector(source)
+    result = connector.scan()
 
-    assert total_rows == 3
-    assert [row[0] for row in active_rows] == ["Alpha", "Gamma"]
+    assert result["id"] == "test_csv"
+    assert result["type"] == "csv"
+    assert result["path"] == str(csv_file)
+    assert len(result["tables"]) == 1
+
+    table = result["tables"][0]
+    assert table["name"] == "records.csv"
+    assert table["row_count"] == 2
+
+    cols_by_name = {col["name"]: col for col in table["columns"]}
+    assert cols_by_name["id"]["type"] == "INTEGER"
+    assert cols_by_name["name"]["type"] == "TEXT"
+    assert cols_by_name["score"]["type"] == "REAL"
+    assert cols_by_name["name"]["samples"] == ["Alpha", "Beta"]
+
+
+def test_csv_connector_missing_file_raises(tmp_path):
+    """Реальный CSVConnector кидает FileNotFoundError, если файла нет."""
+    missing_file = tmp_path / "no_such_file.csv"
+    source = {
+        "id": "missing_csv",
+        "type": "csv",
+        "path": str(missing_file),
+    }
+    connector = CSVConnector(source)
+
+    with pytest.raises(FileNotFoundError):
+        connector.scan()
+
+
+def test_sqlite_connector_scans_database(tmp_path):
+    """Реальный SQLiteConnector сканирует таблицы, счётчик строк и примеры значений."""
+    db_file = tmp_path / "test.sqlite"
+    with sqlite3.connect(db_file) as conn:
+        conn.execute(
+            "CREATE TABLE items (id INTEGER PRIMARY KEY, title TEXT, active INTEGER)"
+        )
+        conn.executemany(
+            "INSERT INTO items (id, title, active) VALUES (?, ?, ?)",
+            [
+                (1, "Alpha", 1),
+                (2, "Beta", 0),
+                (3, "Gamma", 1),
+            ],
+        )
+        conn.commit()
+
+    source = {
+        "id": "test_sqlite",
+        "type": "sqlite",
+        "path": str(db_file),
+    }
+    connector = SQLiteConnector(source)
+    result = connector.scan()
+
+    assert result["id"] == "test_sqlite"
+    assert result["type"] == "sqlite"
+    assert result["path"] == str(db_file)
+    assert len(result["tables"]) == 1
+
+    table = result["tables"][0]
+    assert table["name"] == "items"
+    assert table["row_count"] == 3
+
+    cols_by_name = {col["name"]: col for col in table["columns"]}
+    assert cols_by_name["title"]["type"] == "TEXT"
+    assert cols_by_name["title"]["samples"] == ["Alpha", "Beta", "Gamma"]
