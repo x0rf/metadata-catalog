@@ -2,9 +2,12 @@ from __future__ import annotations
 
 import re
 from typing import Any
+
 import numpy as np
 from rank_bm25 import BM25Plus
 from sentence_transformers import SentenceTransformer, util
+
+from src.search_adapter import adapt_sources_to_documents
 
 
 def normalize_and_tokenize(text: str) -> list[str]:
@@ -37,35 +40,14 @@ class HybridSearchEngine:
         self._doc_embeddings = None
 
     def _build_corpus(self, sources: list[dict[str, Any]]) -> None:
-        for src in sources:
-            src_id = str(src.get("id", ""))
-            src_type = str(src.get("type", ""))
-            for tbl in src.get("tables", []):
-                t_name = str(tbl.get("name", ""))
-                cols = tbl.get("columns", [])
-                col_names = [str(c.get("name", "")) for c in cols if c.get("name")]
-
-                parts = [f"source {src_id} {src_type}", f"table {t_name}"]
-                for c in cols:
-                    c_name = str(c.get("name", ""))
-                    c_type = str(c.get("type", ""))
-                    pii = c.get("pii_type")
-                    samples = [str(s) for s in c.get("samples", [])[:3] if s is not None]
-                    col_desc = f"column {c_name} {c_type}"
-                    if pii:
-                        col_desc += f" pii {pii}"
-                    if samples:
-                        col_desc += " examples " + " ".join(samples)
-                    parts.append(col_desc)
-
-                raw_text = " | ".join(parts)
-                self.documents.append({
-                    "source": src_id,
-                    "table": t_name,
-                    "columns": col_names,
-                    "text": raw_text,
-                    "tokens": normalize_and_tokenize(raw_text),
-                })
+        adapted_docs = adapt_sources_to_documents(sources)
+        self.documents = [
+            {
+                **doc,
+                "tokens": normalize_and_tokenize(doc["text"]),
+            }
+            for doc in adapted_docs
+        ]
 
     def _ensure_embeddings(self) -> None:
         if self._model is None:
