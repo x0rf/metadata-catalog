@@ -1,0 +1,17 @@
+[
+  {"query": "Где хранятся данные о клиентах?", "expected": ["chinook_db.Customer"]},
+  {"query": "Найди электронную почту покупателей", "expected": ["chinook_db.Customer", "hr_data.employees.csv"]},
+  {"query": "В каких таблицах есть телефонные номера?", "expected": ["chinook_db.Customer", "chinook_db.Employee", "hr_data.employees.csv"]},
+  {"query": "Покажи сотрудников и их отделы", "expected": ["chinook_db.Employee", "hr_data.employees.csv"]},
+  {"query": "Где находится зарплата персонала?", "expected": ["hr_data.employees.csv"]},
+  {"query": "Найди платежи и суммы операций", "expected": ["finance_data.transactions.csv", "chinook_db.Invoice", "chinook_db.InvoiceLine"]},
+  {"query": "Информация о транзакциях клиентов", "expected": ["finance_data.transactions.csv"]},
+  {"query": "Счета и даты выставления", "expected": ["chinook_db.Invoice"]},
+  {"query": "Адрес проживания клиента", "expected": ["chinook_db.Customer", "chinook_db.Employee"]},
+  {"query": "Когда сотрудник был нанят на работу?", "expected": ["hr_data.employees.csv", "chinook_db.Employee"]},
+  {"query": "Какие музыкальные композиции входят в альбом?", "expected": ["chinook_db.Track", "chinook_db.Album"]},
+  {"query": "Кто исполняет музыкальные альбомы?", "expected": ["chinook_db.Artist", "chinook_db.Album"]},
+  {"query": "Сколько стоит каждая композиция?", "expected": ["chinook_db.Track", "chinook_db.InvoiceLine"]},
+  {"query": "Найди почтовые индексы и города клиентов", "expected": ["chinook_db.Customer", "chinook_db.Employee"]},
+  {"query": "Статус и валюта финансовой операции", "expected": ["finance_data.transactions.csv"]}
+]

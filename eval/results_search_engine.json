@@ -1,0 +1,1224 @@
+{
+  "queries_sha256": "01587a45eda8f7d82d43d8b0e3ec10e7651e352544a2c04947c66f975a6ad602",
+  "k": 5,
+  "n_scored": 19,
+  "n_total": 20,
+  "p_ceiling": 0.31578947368421056,
+  "summary": {
+    "bm25": {
+      "P@K": 0.06315789473684211,
+      "R@K": 0.21052631578947367,
+      "NDCG@K": 0.20138077142781893,
+      "MRR": 0.21052631578947367,
+      "Hit@K": 0.21052631578947367
+    },
+    "semantic": {
+      "P@K": 0.28421052631578947,
+      "R@K": 0.9035087719298246,
+      "NDCG@K": 0.8421216402847809,
+      "MRR": 0.8508771929824561,
+      "Hit@K": 0.9473684210526315
+    },
+    "hybrid": {
+      "P@K": 0.28421052631578947,
+      "R@K": 0.9035087719298246,
+      "NDCG@K": 0.8421216402847809,
+      "MRR": 0.8508771929824561,
+      "Hit@K": 0.9473684210526315
+    }
+  },
+  "per_query": [
+    {
+      "id": "Q01",
+      "query": "Где хранятся данные о клиентах?",
+      "category": "сущность",
+      "must": [
+        "chinook_db.Customer"
+      ],
+      "acceptable": [
+        "chinook_db.Invoice",
+        "finance_data.transactions.csv"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Customer"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.41765183210372925,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.9832184408687481,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.9832184408687481,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q02",
+      "query": "Найди информацию о платежах и транзакциях",
+      "category": "сущность",
+      "must": [
+        "finance_data.transactions.csv",
+        "chinook_db.Invoice"
+      ],
+      "acceptable": [
+        "chinook_db.InvoiceLine"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Invoice",
+            "finance_data.transactions.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.34832972288131714,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.9790187994940358,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.9790187994940358,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q03",
+      "query": "Где можно посмотреть информацию о сотрудниках?",
+      "category": "сущность",
+      "must": [
+        "chinook_db.Employee",
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Artist",
+            "chinook_db.Invoice"
+          ],
+          "returned": 13,
+          "top_score": 0.29833149909973145,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Artist",
+            "chinook_db.Invoice"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q04",
+      "query": "В каких таблицах есть электронная почта?",
+      "category": "тип данных",
+      "must": [
+        "chinook_db.Customer",
+        "chinook_db.Employee",
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Employee"
+          ],
+          "returned": 3,
+          "top_score": 1.5191370427843123,
+          "precision": 0.6,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "semantic": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice"
+          ],
+          "returned": 13,
+          "top_score": 0.21154814958572388,
+          "precision": 0.6,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice"
+          ],
+          "returned": 13,
+          "top_score": 1.0,
+          "precision": 0.6,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q05",
+      "query": "В каких таблицах хранятся номера телефонов?",
+      "category": "тип данных",
+      "must": [
+        "chinook_db.Customer",
+        "chinook_db.Employee",
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "hr_data.employees.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Employee",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.34483763575553894,
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.6713860725233042,
+          "missed": [
+            "hr_data.employees.csv"
+          ]
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Employee",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.6713860725233042,
+          "missed": [
+            "hr_data.employees.csv"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q06",
+      "query": "Какая зарплата у сотрудников?",
+      "category": "колонка",
+      "must": [
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "hr_data.employees.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Employee",
+            "chinook_db.Artist",
+            "chinook_db.Customer",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.3329095244407654,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Employee",
+            "chinook_db.Artist",
+            "chinook_db.Customer",
+            "chinook_db.InvoiceLine"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q07",
+      "query": "Когда сотрудника приняли на работу?",
+      "category": "колонка",
+      "must": [
+        "chinook_db.Employee",
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.3146325945854187,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q08",
+      "query": "Адреса клиентов для отправки счетов",
+      "category": "колонка",
+      "must": [
+        "chinook_db.Customer",
+        "chinook_db.Invoice"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "hr_data.employees.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.4313555955886841,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "hr_data.employees.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q09",
+      "query": "Список песен и их длительность",
+      "category": "колонка",
+      "must": [
+        "chinook_db.Track"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Track"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Track",
+            "chinook_db.Artist",
+            "chinook_db.Invoice",
+            "chinook_db.PlaylistTrack"
+          ],
+          "returned": 13,
+          "top_score": 0.31125408411026,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.6309297535714574,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Track",
+            "chinook_db.Artist",
+            "chinook_db.Invoice",
+            "chinook_db.PlaylistTrack"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.6309297535714574,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q10",
+      "query": "Исполнители и их альбомы",
+      "category": "связь",
+      "must": [
+        "chinook_db.Artist",
+        "chinook_db.Album"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Album",
+            "chinook_db.Artist"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Artist",
+            "chinook_db.Track",
+            "chinook_db.Customer",
+            "chinook_db.Employee"
+          ],
+          "returned": 13,
+          "top_score": 0.304181843996048,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Artist",
+            "chinook_db.Track",
+            "chinook_db.Customer",
+            "chinook_db.Employee"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q11",
+      "query": "Какие музыкальные жанры есть в каталоге?",
+      "category": "сущность",
+      "must": [
+        "chinook_db.Genre"
+      ],
+      "acceptable": [
+        "chinook_db.Track"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Genre"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Genre",
+            "chinook_db.Playlist",
+            "chinook_db.Track",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.27411600947380066,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.639909328045346,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Genre",
+            "chinook_db.Playlist",
+            "chinook_db.Track",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.639909328045346,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q12",
+      "query": "Сколько стоит одна песня и сколько раз её купили?",
+      "category": "связь",
+      "must": [
+        "chinook_db.Track",
+        "chinook_db.InvoiceLine"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.InvoiceLine",
+            "chinook_db.Track"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Track",
+            "chinook_db.Artist",
+            "chinook_db.Invoice",
+            "chinook_db.Customer"
+          ],
+          "returned": 13,
+          "top_score": 0.24475248157978058,
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.3868528072345416,
+          "missed": [
+            "chinook_db.InvoiceLine"
+          ]
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Track",
+            "chinook_db.Artist",
+            "chinook_db.Invoice",
+            "chinook_db.Customer"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 0.5,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.3868528072345416,
+          "missed": [
+            "chinook_db.InvoiceLine"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q13",
+      "query": "customer email address",
+      "category": "английский",
+      "must": [
+        "chinook_db.Customer"
+      ],
+      "acceptable": [
+        "chinook_db.Employee",
+        "hr_data.employees.csv"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "finance_data.transactions.csv"
+          ],
+          "returned": 4,
+          "top_score": 3.176948250605018,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Invoice",
+            "finance_data.transactions.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.3795435130596161,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice"
+          ],
+          "returned": 13,
+          "top_score": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q14",
+      "query": "transaction amount and currency",
+      "category": "английский",
+      "must": [
+        "finance_data.transactions.csv"
+      ],
+      "acceptable": [
+        "chinook_db.Invoice"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [
+            "finance_data.transactions.csv"
+          ],
+          "returned": 1,
+          "top_score": 6.292148983327608,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 0.8262346571285599,
+          "missed": []
+        },
+        "semantic": {
+          "top": [
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Customer",
+            "chinook_db.Album"
+          ],
+          "returned": 13,
+          "top_score": 0.5409905910491943,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Customer",
+            "chinook_db.Album"
+          ],
+          "returned": 13,
+          "top_score": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q15",
+      "query": "employee salary and department",
+      "category": "английский",
+      "must": [
+        "hr_data.employees.csv"
+      ],
+      "acceptable": [
+        "chinook_db.Employee"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Employee"
+          ],
+          "returned": 2,
+          "top_score": 6.078948453049783,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "semantic": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Employee",
+            "chinook_db.Customer",
+            "chinook_db.InvoiceLine",
+            "finance_data.transactions.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.3979001045227051,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "hr_data.employees.csv",
+            "chinook_db.Employee",
+            "chinook_db.Customer",
+            "chinook_db.InvoiceLine",
+            "finance_data.transactions.csv"
+          ],
+          "returned": 13,
+          "top_score": 1.0,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q16",
+      "query": "мейлы покупателей",
+      "category": "сленг",
+      "must": [
+        "chinook_db.Customer"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Customer"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "hr_data.employees.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.34154826402664185,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Customer",
+            "chinook_db.Employee",
+            "finance_data.transactions.csv",
+            "chinook_db.Invoice",
+            "hr_data.employees.csv"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q17",
+      "query": "Статус и дата создания операции",
+      "category": "колонка",
+      "must": [
+        "finance_data.transactions.csv"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "finance_data.transactions.csv"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.23458831012248993,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.16666666666666666,
+          "ndcg": 0.0,
+          "missed": [
+            "finance_data.transactions.csv"
+          ]
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.16666666666666666,
+          "ndcg": 0.0,
+          "missed": [
+            "finance_data.transactions.csv"
+          ]
+        }
+      }
+    },
+    {
+      "id": "Q18",
+      "query": "Какие треки входят в плейлист?",
+      "category": "связь",
+      "must": [
+        "chinook_db.PlaylistTrack",
+        "chinook_db.Playlist"
+      ],
+      "acceptable": [
+        "chinook_db.Track"
+      ],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Playlist",
+            "chinook_db.PlaylistTrack"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Playlist",
+            "chinook_db.PlaylistTrack",
+            "chinook_db.Track",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.14715956151485443,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.708995963673403,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Album",
+            "chinook_db.Playlist",
+            "chinook_db.PlaylistTrack",
+            "chinook_db.Track",
+            "chinook_db.Artist"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.4,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 0.5,
+          "ndcg": 0.708995963673403,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q19",
+      "query": "Кто чей руководитель среди сотрудников?",
+      "category": "связь",
+      "must": [
+        "chinook_db.Employee"
+      ],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null,
+          "precision": 0.0,
+          "recall": 0.0,
+          "hit": 0.0,
+          "rr": 0.0,
+          "ndcg": 0.0,
+          "missed": [
+            "chinook_db.Employee"
+          ]
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Artist",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.3242911100387573,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Employee",
+            "hr_data.employees.csv",
+            "chinook_db.Customer",
+            "chinook_db.Artist",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.5,
+          "precision": 0.2,
+          "recall": 1.0,
+          "hit": 1.0,
+          "rr": 1.0,
+          "ndcg": 1.0,
+          "missed": []
+        }
+      }
+    },
+    {
+      "id": "Q20",
+      "query": "Прогноз погоды и температура воздуха",
+      "category": "негативный",
+      "must": [],
+      "acceptable": [],
+      "methods": {
+        "bm25": {
+          "top": [],
+          "returned": 0,
+          "top_score": null
+        },
+        "semantic": {
+          "top": [
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Customer",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.07993024587631226
+        },
+        "hybrid": {
+          "top": [
+            "chinook_db.Invoice",
+            "chinook_db.Employee",
+            "chinook_db.InvoiceLine",
+            "chinook_db.Customer",
+            "chinook_db.Track"
+          ],
+          "returned": 13,
+          "top_score": 0.5
+        }
+      }
+    }
+  ]
+}
